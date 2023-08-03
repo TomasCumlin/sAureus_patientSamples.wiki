@@ -75,5 +75,16 @@ Unlike flye, the 16S sequences extracted with barrnap had similar blast results 
 
 Table 2. Comparing the assemblers, the canu on untrimmed data (not processed with NanoFilt) gave the least contigs, whereof one was around 2.8m bp long.
 
+|   |    1 |    2 |    3 |    4 |    5 |    6 |
+|---|-----:|-----:|-----:|-----:|-----:|-----:|
+| 1 |  100 | 99,8 | 99,9 | 99,9 | 99,9 | 99,9 |
+| 2 | 99,8 |  100 | 99,9 | 99,9 | 99,9 | 99,8 |
+| 3 | 99,9 | 99,9 |  100 |  100 |  100 | 99,9 |
+| 4 | 99,9 | 99,9 |  100 |  100 |  100 | 99,9 |
+| 5 | 99,9 | 99,9 |  100 |  100 |  100 | 99,9 |
+| 6 | 99,9 | 99,8 | 99,9 | 99,9 | 99,9 |  100 |
+
+Table 3. Pairwise alignments between the 16S copies of sample barcode3. 
+
 The other samples are currently assembled with canu for more comparisons. 
 

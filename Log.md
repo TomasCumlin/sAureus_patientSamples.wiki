@@ -38,6 +38,8 @@ Initially, the fastq files were assembled in Geneious Prime using [Flye](https:/
 
 Table 1. Besides sample barcode1, the 16S sequences did not align well against each other within the same sample. Because of this reason, a new assembler (canu) was tested to see if the 16S extractions were more successful.
 
+![](https://github.com/TomasCumlin/sAureus_patientSamples/blob/main/images/pairwise_alignment_flye.pdf)
+
 # 2023-08-03
 ## Canu Assembly
 

@@ -1,5 +1,5 @@
 # Before July 2023
-# Flye Assembly
+## Flye Assembly
 
 Initially, the fastq files were assembled in Geneious Prime using [Flye](https://github.com/fenderglass/Flye)
 
@@ -36,4 +36,42 @@ Initially, the fastq files were assembled in Geneious Prime using [Flye](https:/
 |    6    | 16S_barcode_06_4.fasta | strain S33 R  | 99,87 | n/a                             |
 |    6    | 16S_barcode_06_5.fasta | strain S33 R  | 99,87 | n/a                             |
 
-Table 1. Besides sample barcode1, the 16S sequences did not align well against each other within the same sample. Because of this reason, a new assembler (canu) was tested to see if the 16S extractions were more successful. 
+Table 1. Besides sample barcode1, the 16S sequences did not align well against each other within the same sample. Because of this reason, a new assembler (canu) was tested to see if the 16S extractions were more successful.
+
+# 2023-08-03
+## Canu Assembly
+
+Sample barcode3 were assembled using [canu](https://github.com/marbl/canu)
+
+Unlike flye, the 16S sequences extracted with barrnap had similar blast results to the 16S sequences from the reference genomes. For this reason, canu was treated as a more suitable assembler for this data. The 16S sequences of barcode3 also aligned to each other with a match of 99.8 - 100 %, suggesting that the 16S genes are all copies within the same sample. 
+
+| Barcode3                   |              |                |              |
+|----------------------------|--------------|----------------|--------------|
+| Assembly                   | canu_trimmed | canu_untrimmed | flye_trimmed |
+| # contigs (>= 0 bp)        |           26 |              2 |            5 |
+| # contigs (>= 1000 bp)     |           26 |              2 |            5 |
+| # contigs (>= 5000 bp)     |           16 |              1 |            4 |
+| # contigs (>= 10000 bp)    |           11 |              1 |            4 |
+| # contigs (>= 25000 bp)    |            4 |              1 |            3 |
+| # contigs (>= 50000 bp)    |            3 |              1 |            3 |
+| Total length (>= 0 bp)     |      2981496 |        2818947 |      2820928 |
+| Total length (>= 1000 bp)  |      2981496 |        2818947 |      2820928 |
+| Total length (>= 5000 bp)  |      2943935 |        2815251 |      2817308 |
+| Total length (>= 10000 bp) |      2913928 |        2815251 |      2817308 |
+| Total length (>= 25000 bp) |      2804173 |        2815251 |      2799365 |
+| Total length (>= 50000 bp) |      2764414 |        2815251 |      2799365 |
+| # contigs                  |           26 |              2 |            5 |
+| Largest contig             |      1325767 |        2815251 |      1436301 |
+| Total length               |      2981496 |        2818947 |      2820928 |
+| GC (%)                     |         32.8 |       33.29.00 |     33.23.00 |
+| N50                        |      1323964 |        2815251 |      1436301 |
+| N90                        |       114683 |        2815251 |       293693 |
+| auN                        |    1183079.6 |      2811564.7 |    1167383.8 |
+| L50                        |            2 |              1 |            1 |
+| L90                        |            3 |              1 |            3 |
+| # N's per 100 kbp          |            0 |              0 |            0 |
+
+Table 2. Comparing the assemblers, the canu on untrimmed data (not processed with NanoFilt) gave the least contigs, whereof one was around 2.8m bp long.
+
+The other samples are currently assembled with canu for more comparisons. 
+

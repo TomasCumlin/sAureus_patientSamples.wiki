@@ -1,3 +1,4 @@
+# Before July 2023
 # Flye Assembly
 
 Initially, the fastq files were assembled in Geneious Prime using [Flye](https://github.com/fenderglass/Flye)
@@ -35,3 +36,4 @@ Initially, the fastq files were assembled in Geneious Prime using [Flye](https:/
 |    6    | 16S_barcode_06_4.fasta | strain S33 R  | 99,87 | n/a                             |
 |    6    | 16S_barcode_06_5.fasta | strain S33 R  | 99,87 | n/a                             |
 
+Table 1. Besides sample barcode1, the 16S sequences did not align well against each other within the same sample. Because of this reason, a new assembler (canu) was tested to see if the 16S extractions were more successful. 

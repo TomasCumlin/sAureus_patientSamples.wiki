@@ -138,3 +138,9 @@ Table 4. high similarity between the genes.
 | # N's per 100 kbp          | 0             | 0             |
 
 Table 5. Less contigs using canu.
+
+## Barcode02 (via canu)
+
+### Blastn
+
+Similar results to the 16S sequences extracted from various reference SA genomes.

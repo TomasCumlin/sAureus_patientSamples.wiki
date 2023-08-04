@@ -88,3 +88,9 @@ Table 3. Pairwise alignments between the 16S copies of sample barcode3.
 
 The other samples are currently assembled with canu for more comparisons. 
 
+# 2023-08-04
+## Barcode01 (via canu)
+
+### Blastn
+
+Similar results to the 16S sequences extracted from various reference SA genomes.

@@ -158,4 +158,33 @@ Similar results to the 16S sequences extracted from various reference SA genomes
 |         6 | 99,9 | 99,9 | 99,9 | 99,9 | 99,8 |  100 | 99,9 |
 |         7 | 99,8 | 99,8 | 99,8 | 99,8 | 99,8 | 99,9 |  100 |
 
-Table 6. high similarity between the genes.  
+Table 6. high similarity between the genes. 
+
+### Quast analysis
+
+| Assembly                   | barcode2_canu | barcode2_flye |
+|----------------------------|---------------|---------------|
+| # contigs (>= 0 bp)        | 4             | 3             |
+| # contigs (>= 1000 bp)     | 4             | 3             |
+| # contigs (>= 5000 bp)     | 3             | 2             |
+| # contigs (>= 10000 bp)    | 3             | 2             |
+| # contigs (>= 25000 bp)    | 3             | 2             |
+| # contigs (>= 50000 bp)    | 3             | 1             |
+| Total length (>= 0 bp)     | 2942406       | 2879852       |
+| Total length (>= 1000 bp)  | 2942406       | 2879852       |
+| Total length (>= 5000 bp)  | 2938704       | 2876286       |
+| Total length (>= 10000 bp) | 2938704       | 2876286       |
+| Total length (>= 25000 bp) | 2938704       | 2876286       |
+| Total length (>= 50000 bp) | 2938704       | 2848852       |
+| # contigs                  | 4             | 3             |
+| Largest contig             | 2167230       | 2848852       |
+| Total length               | 2942406       | 2879852       |
+| GC (%)                     | 32.9          | 32.91         |
+| N50                        | 2167230       | 2848852       |
+| N90                        | 701815        | 2848852       |
+| auN                        | 1765322.7     | 2818451.5     |
+| L50                        | 1             | 1             |
+| L90                        | 2             | 1             |
+| # N's per 100 kbp          | 0             | 0             |
+
+Table 7. The assembly using flye in Geneious created less contigs, whereof one was 2.8m bp, creating a ring structure. Meanwhile, the canu assembly had more contigs and the sequences more chopped up in comparison. For that reason, the flye assembly looks more successful. On the other hand, the 16s extraction of the canu assembly appears more correct.  

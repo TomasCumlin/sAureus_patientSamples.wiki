@@ -107,3 +107,34 @@ Similar results to the 16S sequences extracted from various reference SA genomes
 |          5 | 99,9 | 99,9 | 99,9 | 99,9 |  100 | 99,9 | 99,9 |
 |          6 | 99,9 | 99,9 | 99,8 | 99,8 | 99,9 |  100 | 99,9 |
 |          7 | 99,9 | 99,9 | 99,9 | 99,9 | 99,9 | 99,9 |  100 |
+
+Table 4. high similarity between the genes.  
+
+### Quast analysis
+
+| Assembly                   | barcode1_canu | barcode1_flye |
+|----------------------------|---------------|---------------|
+| # contigs (>= 0 bp)        | 3             | 8             |
+| # contigs (>= 1000 bp)     | 3             | 8             |
+| # contigs (>= 5000 bp)     | 2             | 7             |
+| # contigs (>= 10000 bp)    | 2             | 7             |
+| # contigs (>= 25000 bp)    | 2             | 6             |
+| # contigs (>= 50000 bp)    | 1             | 5             |
+| Total length (>= 0 bp)     | 2781629       | 2772387       |
+| Total length (>= 1000 bp)  | 2781629       | 2772387       |
+| Total length (>= 5000 bp)  | 2777942       | 2768701       |
+| Total length (>= 10000 bp) | 2777942       | 2768701       |
+| Total length (>= 25000 bp) | 2777942       | 2751475       |
+| Total length (>= 50000 bp) | 2736840       | 2724049       |
+| # contigs                  | 3             | 8             |
+| Largest contig             | 2736840       | 1370187       |
+| Total length               | 2781629       | 2772387       |
+| GC (%)                     | 32.84         | 32.8          |
+| N50                        | 2736840       | 740192        |
+| N90                        | 2736840       | 179803        |
+| auN                        | 2693384.4     | 928339.1      |
+| L50                        | 1             | 2             |
+| L90                        | 1             | 4             |
+| # N's per 100 kbp          | 0             | 0             |
+
+Table 5. Less contigs using canu.

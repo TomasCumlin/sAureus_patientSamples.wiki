@@ -242,3 +242,101 @@ Table 8. high similarity between the genes.
 | # N's per 100 kbp          | 0             | 0                        |
 
 Table 9. The assembly using canu has less and longer contigs.
+
+## Barcode05 (via canu)
+
+### Blastn
+
+Similar results to the 16S sequences extracted from various reference SA genomes.
+
+### Pairwise alignment
+
+| Barcode 5 |      |      |      |      |      |      |
+|-----------|------|------|------|------|------|------|
+|           |    1 |    2 |    3 |    4 |    5 |    6 |
+|         1 |  100 | 99,9 | 99,9 | 99,9 | 99,9 | 99,8 |
+|         2 | 99,9 |  100 | 99,9 | 99,9 | 99,9 | 99,8 |
+|         3 | 99,9 | 99,9 |  100 |  100 |  100 | 99,9 |
+|         4 | 99,9 | 99,9 |  100 |  100 |  100 | 99,9 |
+|         5 | 99,9 | 99,9 |  100 |  100 |  100 | 99,9 |
+|         6 | 99,8 | 99,8 | 99,9 | 99,9 | 99,9 |  100 |
+
+Table 10. high similarity between the genes. 
+
+### Quast analysis
+| Assembly                   | barcode05_flye | saureus_barcode5.contigs |
+|----------------------------|----------------|--------------------------|
+| # contigs (>= 0 bp)        | 6              | 2                        |
+| # contigs (>= 1000 bp)     | 6              | 2                        |
+| # contigs (>= 5000 bp)     | 4              | 1                        |
+| # contigs (>= 10000 bp)    | 3              | 1                        |
+| # contigs (>= 25000 bp)    | 2              | 1                        |
+| # contigs (>= 50000 bp)    | 1              | 1                        |
+| Total length (>= 0 bp)     | 2907247        | 2902816                  |
+| Total length (>= 1000 bp)  | 2907247        | 2902816                  |
+| Total length (>= 5000 bp)  | 2899486        | 2899125                  |
+| Total length (>= 10000 bp) | 2894391        | 2899125                  |
+| Total length (>= 25000 bp) | 2874717        | 2899125                  |
+| Total length (>= 50000 bp) | 2830788        | 2899125                  |
+| # contigs                  | 6              | 2                        |
+| Largest contig             | 2830788        | 2899125                  |
+| Total length               | 2907247        | 2902816                  |
+| GC (%)                     | 32.82          | 32.81                    |
+| N50                        | 2830788        | 2899125                  |
+| N90                        | 2830788        | 2899125                  |
+| auN                        | 2757156.7      | 2895443.4                |
+| L50                        | 1              | 1                        |
+| L90                        | 1              | 1                        |
+| # N's per 100 kbp          | 0              | 0                        |
+
+Table 11. The assembly using canu has less contigs.
+
+
+## Barcode06 (via canu)
+
+### Blastn
+
+Similar results to the 16S sequences extracted from various reference SA genomes.
+
+### Pairwise alignment
+
+| Barcode 6 |      |      |      |      |      |      |
+|-----------|------|------|------|------|------|------|
+|           |    1 |    2 |    3 |    4 |    5 |    6 |
+|         1 |  100 |  100 |  100 | 99,9 | 99,9 | 99,9 |
+|         2 |  100 |  100 |  100 | 99,9 | 99,9 | 99,9 |
+|         3 |  100 |  100 |  100 | 99,9 | 99,9 | 99,9 |
+|         4 | 99,9 | 99,9 | 99,9 |  100 | 99,8 | 99,9 |
+|         5 | 99,9 | 99,9 | 99,9 | 99,8 |  100 | 99,8 |
+|         6 | 99,9 | 99,9 | 99,9 | 99,9 | 99,8 |  100 |
+
+Table 12. high similarity between the genes. 
+
+### Quast analysis
+
+| Assembly                   | barcode06_flye | saureus_barcode6.contigs |
+|----------------------------|----------------|--------------------------|
+| # contigs (>= 0 bp)        | 5              | 11                       |
+| # contigs (>= 1000 bp)     | 5              | 11                       |
+| # contigs (>= 5000 bp)     | 4              | 9                        |
+| # contigs (>= 10000 bp)    | 4              | 9                        |
+| # contigs (>= 25000 bp)    | 4              | 9                        |
+| # contigs (>= 50000 bp)    | 3              | 2                        |
+| Total length (>= 0 bp)     | 2852916        | 3116319                  |
+| Total length (>= 1000 bp)  | 2852916        | 3116319                  |
+| Total length (>= 5000 bp)  | 2849266        | 3108951                  |
+| Total length (>= 10000 bp) | 2849266        | 3108951                  |
+| Total length (>= 25000 bp) | 2849266        | 3108951                  |
+| Total length (>= 50000 bp) | 2821832        | 2896354                  |
+| # contigs                  | 5              | 11                       |
+| Largest contig             | 2472699        | 2840819                  |
+| Total length               | 2852916        | 3116319                  |
+| GC (%)                     | 32.81          | 32.46                    |
+| N50                        | 2472699        | 2840819                  |
+| N90                        | 293486         | 2840819                  |
+| auN                        | 2174700.2      | 2592839.8                |
+| L50                        | 1              | 1                        |
+| L90                        | 2              | 1                        |
+| # N's per 100 kbp          | 0              | 0                        |
+
+Table 13. The assembly using canu has less and longer contigs.

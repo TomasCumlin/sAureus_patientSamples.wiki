@@ -340,3 +340,12 @@ Table 12. high similarity between the genes.
 | # N's per 100 kbp          | 0              | 0                        |
 
 Table 13. The assembly using canu has less and longer contigs.
+
+## Summary of the assemblies
+* Canu was tried for assembling instead of flye
+* Canu assemblies gave fewer contigs and longer "largest contig"
+* 16S sequences were extracted using barrnap 
+* 16S sequences of canu-assemblies showed same blastn results as to some SA reference genomes. 
+* 16S sequences of canu-assemblies has high similarity in the pairwise alignment, suggesting they are copies. 
+* Overall, the canu assembly gave more reliable contig files. 
+* A phylogentic tree using phylophlan is currently run on the marvin cluster, using 1000 reference genomes and the 6 canu assemblies. 

@@ -349,3 +349,11 @@ Table 13. The assembly using canu has less and longer contigs.
 * 16S sequences of canu-assemblies has high similarity in the pairwise alignment, suggesting they are copies. 
 * Overall, the canu assembly gave more reliable contig files. 
 * A phylogentic tree using phylophlan is currently run on the marvin cluster, using 1000 reference genomes and the 6 canu assemblies. 
+
+# 2023-08-10
+
+Tree-file completed using Phylophlan and 1000 reference genomes available in one of their tutorials. 
+
+File:
+
+[RAxML_bestTree.input_references_refined.tre](https://github.com/TomasCumlin/sAureus_patientSamples/blob/main/tree_files/RAxML_bestTree.input_references_refined.tre)

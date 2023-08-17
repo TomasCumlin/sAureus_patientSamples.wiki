@@ -479,4 +479,8 @@ Table 15. Sample with barcode 7,10,11 and 12 consist of many contigs. Sample 10 
 ## 16S analysis (Barrnap)
 
 Barcode 8 and 13 have identical copies of 16S when aligning them pairwise. Sample 7, 10,11 and 12 do not have identical copies.
+
+## Trimming + assembly
+
+Sample 7,10,11 and 12 are trimmed with NanoFilt before assembling in an attempt to improve them. Flye couldn't be installed using conda, so canu is tried again. Sample 7 had too low coverage after trimming to be assembled. If the other assemblies look bad, a new attempt to install and use flye on trimmed data, will be made.
  

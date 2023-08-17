@@ -440,3 +440,36 @@ Prokka was used to annotate genes in the six samples. Thereafter, the detected g
 Table 14. Gene detected in the annotated sample file is marked with a *
 
 The genes were searched for using the script find_genes.py
+
+
+# 2023-08-17
+
+* Barcode 7-13 sequenced
+
+* Canu assembly completed. Too low coverage for assembling barcode 9
+
+## QUAST analysis
+
+| Assembly                   | saureus_barcode07.contigs | saureus_barcode08.contigs | saureus_barcode10.contigs | saureus_barcode11.contigs | saureus_barcode12.contigs | saureus_barcode13.contigs |   |
+|----------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---|
+| # contigs (>= 0 bp)        |                       106 |                         3 |                       356 |                        29 |                        64 |                         2 |   |
+| # contigs (>= 1000 bp)     |                       106 |                         3 |                       356 |                        29 |                        64 |                         2 |   |
+| # contigs (>= 5000 bp)     |                        87 |                         2 |                       284 |                        26 |                        48 |                         1 |   |
+| # contigs (>= 10000 bp)    |                        66 |                         2 |                       161 |                        26 |                        41 |                         1 |   |
+| # contigs (>= 25000 bp)    |                        46 |                         2 |                        63 |                        24 |                        32 |                         1 |   |
+| # contigs (>= 50000 bp)    |                        13 |                         1 |                        23 |                        18 |                        20 |                         1 |   |
+| Total length (>= 0 bp)     |                   2989263 |                   2900798 |                   8326873 |                   2809928 |                   2827072 |                   2817586 |   |
+| Total length (>= 1000 bp)  |                   2989263 |                   2900798 |                   8326873 |                   2809928 |                   2827072 |                   2817586 |   |
+| Total length (>= 5000 bp)  |                   2927293 |                   2897104 |                   8052145 |                   2798863 |                   2783438 |                   2813904 |   |
+| Total length (>= 10000 bp) |                   2769792 |                   2897104 |                   7193903 |                   2798863 |                   2725493 |                   2813904 |   |
+| Total length (>= 25000 bp) |                   2392082 |                   2897104 |                   5710410 |                   2770875 |                   2587875 |                   2813904 |   |
+| Total length (>= 50000 bp) |                   1229619 |                   2859468 |                   4267495 |                   2555879 |                   2137051 |                   2813904 |   |
+| # contigs                  |                       106 |                         3 |                       356 |                        29 |                        64 |                         2 |   |
+| Largest contig             |                    203265 |                   2859468 |                   1575972 |                    361359 |                    242192 |                   2813904 |   |
+| Total length               |                   2989263 |                   2900798 |                   8326873 |                   2809928 |                   2827072 |                   2817586 |   |
+| GC (%)                     |                  33.22.00 |                  33.31.00 |                  39.07.00 |                  33.27.00 |                  33.21.00 |                  33.28.00 |   |
+| N50                        |                     41406 |                   2859468 |                     52334 |                    166678 |                     84719 |                   2813904 |   |
+| N75                        |                     29150 |                   2859468 |                     18206 |                    100688 |                     50471 |                   2813904 |   |
+| L50                        |                        19 |                         1 |                        21 |                         6 |                        10 |                         1 |   |
+| L75                        |                        41 |                         1 |                        88 |                        12 |                        20 |                         1 |   |
+| # N's per 100 kbp          |                     00.00 |                     00.00 |                     00.00 |                     00.00 |                     00.00 |                     00.00 |   |

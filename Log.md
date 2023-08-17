@@ -473,3 +473,10 @@ The genes were searched for using the script find_genes.py
 | L50                        |                        19 |                         1 |                        21 |                         6 |                        10 |                         1 |
 | L75                        |                        41 |                         1 |                        88 |                        12 |                        20 |                         1 |
 | # N's per 100 kbp          |                     00.00 |                     00.00 |                     00.00 |                     00.00 |                     00.00 |                     00.00 |
+
+Table 15. Sample with barcode 7,10,11 and 12 consist of many contigs. Sample 10 has an unreasonable total length (8326873). Sample 10 also has a short longest contig, unlike the others which are around 2,8m. 
+
+## 16S analysis (Barrnap)
+
+Barcode 8 and 13 have identical copies of 16S when aligning them pairwise. Sample 7, 10,11 and 12 do not have identical copies.
+ 

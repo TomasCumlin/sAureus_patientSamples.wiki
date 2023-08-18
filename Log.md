@@ -484,3 +484,28 @@ Barcode 8 and 13 have identical copies of 16S when aligning them pairwise. Sampl
 
 Sample 7,10,11 and 12 are trimmed with NanoFilt before assembling in an attempt to improve them. Flye couldn't be installed using conda, so canu is tried again. Sample 7 had too low coverage after trimming to be assembled. If the other assemblies look bad, a new attempt to install and use flye on trimmed data, will be made.
  
+# 2023-08-18
+
+## Trimming + assembly
+
+Trimming had no affect when assembling using canu again. 
+
+
+## CheckM
+
+| Sample            | Lineage           | Genomes | Completeness | Contamination | GC     | Genome Size | Contigs | Largest contig | N50     |
+|-------------------|-------------------|---------|--------------|---------------|--------|-------------|---------|----------------|---------|
+| saureus_barcode01 | g__Staphylococcus |      45 |        99,51 |          0,08 | 32,84% |     2781629 |       3 |        2736840 | 2736840 |
+| saureus_barcode02 | g__Staphylococcus |      45 |        99,51 |          0,22 | 32,90% |     2942406 |       4 |        2167230 | 2167230 |
+| saureus_barcode03 | g__Staphylococcus |      45 |        99,51 |          0,47 | 32,89% |     2818947 |       2 |        2815251 | 2815251 |
+| saureus_barcode04 | g__Staphylococcus |      45 |        99,51 |          0,08 | 32,84% |     2762284 |       8 |        1395801 | 1395801 |
+| saureus_barcode05 | g__Staphylococcus |      45 |        99,51 |          0,91 | 32,81% |     2902816 |       2 |        2899125 | 2899125 |
+| saureus_barcode06 | g__Staphylococcus |      45 |        99,51 |          1,48 | 32,46% |     3116319 |      11 |        2840819 | 2840819 |
+| saureus_barcode07 | g__Staphylococcus |      45 |        97,80 |          0,27 | 32,82% |     2989263 |     106 |         203265 |   41406 |
+| saureus_barcode08 | g__Staphylococcus |      45 |        99,51 |          0,22 | 32,91% |     2900798 |       3 |        2859468 | 2859468 |
+| saureus_barcode10 | root              |    5656 |       100,00 |        140,15 | 38,67% |     8326873 |     356 |        1575972 |   52334 |
+| saureus_barcode11 | g__Staphylococcus |      45 |        98,81 |          0,22 | 32,87% |     2809928 |      29 |         361359 |  166678 |
+| saureus_barcode12 | g__Staphylococcus |      45 |        99,51 |          0,44 | 32,81% |     2827072 |      64 |         242192 |   84719 |
+| saureus_barcode13 | g__Staphylococcus |      45 |        99,51 |          0,18 | 32,88% |     2817586 |       2 |        2813904 | 2813904 |
+
+Table 16. CheckM uses marker genes to estimate completeness, contamination etc. 

@@ -493,19 +493,19 @@ Trimming had no affect when assembling using canu again.
 
 ## CheckM
 
-| Sample            | Lineage           | Genomes | Completeness | Contamination | GC     | Genome Size | Contigs | Largest contig | N50     |
-|-------------------|-------------------|---------|--------------|---------------|--------|-------------|---------|----------------|---------|
-| saureus_barcode01 | g__Staphylococcus |      45 |        99,51 |          0,08 | 32,84% |     2781629 |       3 |        2736840 | 2736840 |
-| saureus_barcode02 | g__Staphylococcus |      45 |        99,51 |          0,22 | 32,90% |     2942406 |       4 |        2167230 | 2167230 |
-| saureus_barcode03 | g__Staphylococcus |      45 |        99,51 |          0,47 | 32,89% |     2818947 |       2 |        2815251 | 2815251 |
-| saureus_barcode04 | g__Staphylococcus |      45 |        99,51 |          0,08 | 32,84% |     2762284 |       8 |        1395801 | 1395801 |
-| saureus_barcode05 | g__Staphylococcus |      45 |        99,51 |          0,91 | 32,81% |     2902816 |       2 |        2899125 | 2899125 |
-| saureus_barcode06 | g__Staphylococcus |      45 |        99,51 |          1,48 | 32,46% |     3116319 |      11 |        2840819 | 2840819 |
-| saureus_barcode07 | g__Staphylococcus |      45 |        97,80 |          0,27 | 32,82% |     2989263 |     106 |         203265 |   41406 |
-| saureus_barcode08 | g__Staphylococcus |      45 |        99,51 |          0,22 | 32,91% |     2900798 |       3 |        2859468 | 2859468 |
-| saureus_barcode10 | root              |    5656 |       100,00 |        140,15 | 38,67% |     8326873 |     356 |        1575972 |   52334 |
-| saureus_barcode11 | g__Staphylococcus |      45 |        98,81 |          0,22 | 32,87% |     2809928 |      29 |         361359 |  166678 |
-| saureus_barcode12 | g__Staphylococcus |      45 |        99,51 |          0,44 | 32,81% |     2827072 |      64 |         242192 |   84719 |
-| saureus_barcode13 | g__Staphylococcus |      45 |        99,51 |          0,18 | 32,88% |     2817586 |       2 |        2813904 | 2813904 |
+| Sample            | Lineage           | Genomes | Completeness | Contamination | GC     | Genome Size | Contigs | Largest contig | N50     | Strain heterogeneity |
+|-------------------|-------------------|---------|--------------|---------------|--------|-------------|---------|----------------|---------|----------------------|
+| saureus_barcode01 | g__Staphylococcus |      45 |        99,51 |          0,08 | 32,84% |     2781629 |       3 |        2736840 | 2736840 |                  0,0 |
+| saureus_barcode02 | g__Staphylococcus |      45 |        99,51 |          0,22 | 32,90% |     2942406 |       4 |        2167230 | 2167230 |                  0,0 |
+| saureus_barcode03 | g__Staphylococcus |      45 |        99,51 |          0,47 | 32,89% |     2818947 |       2 |        2815251 | 2815251 |                 92,1 |
+| saureus_barcode04 | g__Staphylococcus |      45 |        99,51 |          0,08 | 32,84% |     2762284 |       8 |        1395801 | 1395801 |                  0,0 |
+| saureus_barcode05 | g__Staphylococcus |      45 |        99,51 |          0,91 | 32,81% |     2902816 |       2 |        2899125 | 2899125 |                 62,5 |
+| saureus_barcode06 | g__Staphylococcus |      45 |        99,51 |          1,48 | 32,46% |     3116319 |      11 |        2840819 | 2840819 |                 95,2 |
+| saureus_barcode07 | g__Staphylococcus |      45 |        97,80 |          0,27 | 32,82% |     2989263 |     106 |         203265 |   41406 |                 67,1 |
+| saureus_barcode08 | g__Staphylococcus |      45 |        99,51 |          0,22 | 32,91% |     2900798 |       3 |        2859468 | 2859468 |                  0,0 |
+| saureus_barcode10 | root              |    5656 |       100,00 |        140,15 | 38,67% |     8326873 |     356 |        1575972 |   52334 |                 17,1 |
+| saureus_barcode11 | g__Staphylococcus |      45 |        98,81 |          0,22 | 32,87% |     2809928 |      29 |         361359 |  166678 |                  0,0 |
+| saureus_barcode12 | g__Staphylococcus |      45 |        99,51 |          0,44 | 32,81% |     2827072 |      64 |         242192 |   84719 |                 57,1 |
+| saureus_barcode13 | g__Staphylococcus |      45 |        99,51 |          0,18 | 32,88% |     2817586 |       2 |        2813904 | 2813904 |                 75,0 |
 
-Table 16. CheckM uses marker genes to estimate completeness, contamination etc. 
+Table 16. CheckM uses marker genes to estimate completeness, contamination etc. Barcode 10 looks awful. High heterogeneity in several samples! 

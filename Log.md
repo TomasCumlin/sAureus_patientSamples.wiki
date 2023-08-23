@@ -509,3 +509,66 @@ Trimming had no affect when assembling using canu again.
 | saureus_barcode13 | g__Staphylococcus |      45 |        99,51 |          0,18 | 32,88% |     2817586 |       2 |        2813904 | 2813904 |                 75,0 |
 
 Table 16. CheckM uses marker genes to estimate completeness, contamination etc. Barcode 10 looks awful. High heterogeneity in several samples! 
+
+# 2023-08-23
+
+## Gene Annotation
+
+* It was concluded that the previous search for wanted genes in the annotation files from Prokka (Table 14), some of our gene names did not match the names in the annotation files. Therefore, the gene list was updated and removed genes that does not exist in the Prokka databse. 
+
+| Gene   | Product                                          | Sample_1 | Sample_2 | Sample_3 | Sample_4 | Sample_5 | Sample_6 |
+|--------|--------------------------------------------------|----------|----------|----------|----------|----------|----------|
+| hlgB   | Gamma-hemolysin component B                      | *        | *        | *        | *        | *        | *        |
+| sspA   | Glutamyl endopeptidase                           | *        | *        | *        | *        | *        | *        |
+| sspB   | Staphopain B                                     | *        | *        | *        | *        | *        | *        |
+| sspC   | Staphostatin B                                   | *        | *        | *        | *        | *        | *        |
+| aroE   | Shikimate dehydrogenase (NADP(+))                | *        | *        | *        | *        | *        | *        |
+| glpF   | Glycerol uptake facilitator protein              | *        | *        | *        | *        | *        | *        |
+| gmk    | Guanylate kinase                                 | *        | *        | *        | *        | *        | *        |
+| pta    | Phosphate acetyltransferase                      | *        | *        | *        | *        | *        | *        |
+| femB   | Aminoacyltransferase FemB                        | *        | *        | *        | *        | *        | *        |
+| icaA   | Poly-beta-1                                      | *        | *        | *        | *        | *        | *        |
+| fnbB   | Fibronectin-binding protein B                    | *        | *        | *        | *        | *        | *        |
+| katA   | Catalase                                         | *        | *        | *        | *        | *        | *        |
+| gyrA   | DNA gyrase subunit A                             | *        | *        | *        | *        | *        | *        |
+| gyrB   | DNA gyrase subunit B                             | *        | *        | *        | *        | *        | *        |
+| hldD   | ADP-L-glycero-D-manno-heptose-6-epimerase        | *        | *        | *        | *        | *        | *        |
+| lipA_1 | Lipase 1                                         | *        | *        | *        | *        | *        | *        |
+| lipA_2 | Lipoyl synthase                                  | *        | *        | *        | *        | *        | *        |
+| lip2   | Lipase 2                                         | *        | *        | *        | *        | *        | *        |
+| femA_1 | Aminoacyltransferase FemA                        | *        | *        | *        | *        | *        | *        |
+| femA_2 | Aminoacyltransferase FemA                        | *        | *        | *        | *        | *        | *        |
+| msrA1  | Peptide methionine sulfoxide reductase MsrA 1    | *        | *        | *        | *        | *        | *        |
+| msrA2  | Peptide methionine sulfoxide reductase MsrA 2    | *        | *        | *        | *        | *        | *        |
+| msrAB  | Peptide methionine sulfoxide reductase msrA/msrB | *        | *        | *        | *        | *        | *        |
+| tetA   | Tetracycline resistance protein                  | *        | *        | *        | *        | *        | *        |
+| arcC1  | Carbamate kinase 1                               | *        | *        | *        | *        | *        | *        |
+| arcC2  | Carbamate kinase 2                               | *        | *        | *        | *        | *        | *        |
+| hlgC   | Gamma-hemolysin component C                      | *        | n/a      | *        | *        | *        | *        |
+| splB   | Serine protease SplB                             | *        | *        | n/a      | *        | *        | *        |
+| sak    | Staphylokinase                                   | *        | *        | *        | n/a      | *        | *        |
+| nuc    | Thermonuclease                                   | *        | *        | *        | *        | *        | n/a      |
+| mecA   | Adapter protein MecA                             | *        | *        | *        | *        | n/a      | *        |
+| spA    | Immunoglobulin G-binding protein A               | n/a      | *        | *        | *        | *        | *        |
+| fnbA   | Fibronectin-binding protein A                    | n/a      | *        | *        | *        | *        | *        |
+| hlb_1  | Phospholipase C                                  | *        | *        | *        | n/a      | *        | *        |
+| hlb_2  | Phospholipase C                                  | *        | *        | *        | n/a      | *        | *        |
+| hly    | Alpha-hemolysin                                  | *        | n/a      | *        | *        | *        | *        |
+| entA_1 | Enterotoxin type A                               | *        | *        | *        | n/a      | *        | *        |
+| entA_2 | Enterotoxin type A                               | *        | *        | *        | n/a      | *        | *        |
+| tpiA   | Triosephosphate isomerase                        | *        | *        | *        | *        | *        | n/a      |
+| entA_3 | Enterotoxin type A                               | *        | *        | n/a      | n/a      | *        | *        |
+| clfa   | Clumping factor A                                | *        | n/a      | *        | *        | n/a      | n/a      |
+| sraP   | Serine-rich adhesin for platelets                | n/a      | n/a      | *        | *        | *        | n/a      |
+| lukEv  | Leucotoxin LukEv                                 | *        | n/a      | n/a      | *        | n/a      | *        |
+| hylB   | Hyaluronate lyase                                | *        | *        | n/a      | n/a      | *        | n/a      |
+| entA_4 | Enterotoxin type A                               | *        | n/a      | n/a      | n/a      | *        | *        |
+| entD_1 | Enterotoxin type D                               | *        | n/a      | *        | n/a      | n/a      | *        |
+| entD_2 | Enterotoxin type D                               | *        | n/a      | *        | n/a      | n/a      | *        |
+| blaZ   | Beta-lactamase                                   | *        | n/a      | n/a      | n/a      | *        | n/a      |
+| tst    | Toxic shock syndrome toxin-1                     | n/a      | n/a      | n/a      | n/a      | *        | n/a      |
+| entD_3 | Enterotoxin type D                               | n/a      | n/a      | n/a      | n/a      | n/a      | *        |
+| entD_4 | Enterotoxin type D                               | n/a      | n/a      | n/a      | n/a      | n/a      | *        |
+| pvl    | phage protein                                    | n/a      | n/a      | n/a      | n/a      | n/a      | n/a      |
+
+Table 17. Updated table with summary of detected genes in the annotation files from Prokka, only samples 1-6. 

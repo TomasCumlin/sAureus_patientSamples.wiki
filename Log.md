@@ -622,3 +622,20 @@ The python script that searches for genes was modified so the reference gene nam
 | pvl   | phage protein                               | n/a      | n/a      | n/a      | n/a      | n/a      | n/a      |
 
 Table 18. Genes present in sample 1-6, based on the reference gene list. 
+
+
+# 2023-08-28
+
+## Contamination check (fastq-screen)
+
+Contamination check was performed using fastq-screen on sample 1-13. 
+
+Databse included S. Aureus, Homo Sapiens, Vectors, E Coli, S Epidermidis among others. 
+
+No major contamination detected of the species included in the database.
+
+Most samples had most of its reads mapped to S Aureus reference genome. 
+
+Sample 5 and 10 only had 13.5 and 33.33% match with S aureus respectively. 
+
+Sample 6 failed to be analysed with fastq-screen. 

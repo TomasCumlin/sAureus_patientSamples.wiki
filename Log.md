@@ -701,3 +701,14 @@ Sample 6 failed to be analysed with fastq-screen.
 | 4         | 99.9  | 99.9  | 100.0 | 100.0 | 100.0 | 100.0 |
 | 5         | 99.9  | 99.9  | 100.0 | 100.0 | 100.0 | 100.0 |
 | 6         | 99.9  | 99.9  | 100.0 | 100.0 | 100.0 | 100.0 |
+
+
+# 2023-09-05
+
+## Plasmids extracted from contigs
+
+All canu assemblies (barcode 01-13, excluding barcode 09), had their plasmids detected and extracted using web tool PlasmidFinder.
+
+Sample 3,10 and 13 had no plasmids detected. 
+
+The other files, fsa-files with plasmid-sequences and tsv-files with summaries, are uploaded to GitHub under the folder "Plasmids"

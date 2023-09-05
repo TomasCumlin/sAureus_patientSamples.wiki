@@ -712,3 +712,7 @@ All canu assemblies (barcode 01-13, excluding barcode 09), had their plasmids de
 Sample 3,10 and 13 had no plasmids detected. 
 
 The other files, fsa-files with plasmid-sequences and tsv-files with summaries, are uploaded to GitHub under the folder "Plasmids"
+
+### Plasmids annotated with Prokka
+
+All fsa-files annotated with Prokka only presented hypothetical protein. 

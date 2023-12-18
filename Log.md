@@ -716,3 +716,21 @@ The other files, fsa-files with plasmid-sequences and tsv-files with summaries, 
 ### Plasmids annotated with Prokka
 
 All fsa-files annotated with Prokka only presented hypothetical protein. 
+
+# 2023-12-18
+
+*All 21 samples were given their correct sample name
+*The raw data was assembled in Geneious using Flye
+* The contigs (fasta files) were annotated using prokka
+* Abundance of relevant genes were checked using find_genes_updated.py
+
+## Prokka results
+
+| Software       | Link                                                                                              | Workflow                           |
+|----------------|---------------------------------------------------------------------------------------------------|------------------------------------|
+| Geneious Prime | [geneious.com](https://www.geneious.com/features/)                                                | Both                               |
+| Python         | [python.org](https://www.python.org/downloads/)                                                   | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
+| Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop/)                                     | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
+| Nextclade CLI  | [Nextclade-cli](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
+
+_Table 19. Looks in genes_sorted_all.csv to see all samples._

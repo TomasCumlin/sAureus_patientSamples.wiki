@@ -724,7 +724,7 @@ All fsa-files annotated with Prokka only presented hypothetical protein.
 * The contigs (fasta files) were annotated using prokka
 * Abundance of relevant genes were checked using find_genes_updated.py
 
-## Prokka results
+## Prokka results (--evalue 1e-6)
 
 | Gene  | Product                                     | 16_02_70 | 16_02_70_b | 176_22_08 | 193_66 | 193_66_Naxtra | 193 | 196 | 196E | 209_67 | 209_79 | 5209 | 6131 | 8530 | 17791 | 25923_78 | 25923_81 | AMB-81-3 | CAMP1 | COVAN1 | R3811 | US1000 |
 |-------|---------------------------------------------|----------|------------|-----------|--------|---------------|-----|-----|------|--------|--------|------|------|------|-------|----------|----------|----------|-------|--------|-------|--------|

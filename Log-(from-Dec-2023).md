@@ -7,6 +7,13 @@ _This log is for all bioinformatic work starting December 2023. All 21 samples h
 * Remove duplicates
 * De novo assembly using Flye
 
+## 2023-12-18 (Annotation using Prokka)
+
+Prokka was used to annotate the contigs. Adjusting the e-value did not change number of genes detected in the samples. It is uncertain if Prokka is available to detect all genes of interest, if there is any mutations/sequencing errors. It has been concluded to manually annotate the samples in Geneious Prime instead.
+
+[Prokka results](https://github.com/TomasCumlin/sAureus_patientSamples/wiki/Log#2023-12-18)
+
+
 ## 2023-12-20 (QC with CheckM)
 
 | Sample        | marker lineage    | # genomes | Completeness (%) | Contamination (%) | GC     | Genome size | contigs | Longest contig | N50 (contigs) |
